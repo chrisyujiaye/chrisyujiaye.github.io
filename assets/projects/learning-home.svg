@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="820" viewBox="0 0 1280 820" role="img" aria-labelledby="title desc">
+  <title id="title">知趣学园学习首页界面示意</title>
+  <desc id="desc">独立绘制的儿童家庭学习平台功能结构图，不是应用实机截图</desc>
+  <rect width="1280" height="820" fill="#f6f7fb"/>
+  <rect x="0" y="0" width="1280" height="60" fill="#fff"/>
+  <path d="M0 59h1280" stroke="#e5e7ef"/>
+  <circle cx="35" cy="30" r="13" fill="#5968d9"/>
+  <path d="m28 30 5 5 10-11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="58" y="35" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#222841">知趣学园</text>
+  <text x="1090" y="35" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#777d90">独立绘制 · 界面示意</text>
+  <rect x="0" y="60" width="198" height="760" fill="#fff"/>
+  <path d="M197 60v760" stroke="#e5e7ef"/>
+  <text x="28" y="104" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#9aa0b2">学习空间</text>
+  <rect x="18" y="120" width="162" height="42" rx="6" fill="#eef0ff"/>
+  <circle cx="40" cy="141" r="6" fill="#5968d9"/><text x="58" y="146" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#4656ce">今日学习</text>
+  <g font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#656b7e">
+    <circle cx="40" cy="192" r="6" fill="#8c94a8"/><text x="58" y="197">全年计划</text>
+    <circle cx="40" cy="242" r="6" fill="#8c94a8"/><text x="58" y="247">专题练习</text>
+    <circle cx="40" cy="292" r="6" fill="#8c94a8"/><text x="58" y="297">游戏闯关</text>
+    <circle cx="40" cy="342" r="6" fill="#8c94a8"/><text x="58" y="347">错题复习</text>
+    <circle cx="40" cy="392" r="6" fill="#8c94a8"/><text x="58" y="397">试卷练习</text>
+  </g>
+  <rect x="227" y="91" width="1023" height="227" rx="9" fill="#edf0ff"/>
+  <circle cx="1123" cy="207" r="90" fill="#d9ddfb"/>
+  <circle cx="1123" cy="207" r="58" fill="#c0c9ff"/>
+  <path d="m1088 207 24 25 49-55" fill="none" stroke="#5968d9" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="265" y="139" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#5862bb">今天，从一小步开始</text>
+  <text x="263" y="183" font-family="Microsoft YaHei,sans-serif" font-size="28" font-weight="700" fill="#272c49">你好，小探索家</text>
+  <text x="265" y="215" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#656b83">看看学习计划，选一节课慢慢来。</text>
+  <rect x="263" y="245" width="125" height="40" rx="5" fill="#5968d9"/><text x="288" y="270" font-family="Microsoft YaHei,sans-serif" font-size="13" fill="#fff">继续学习　›</text>
+  <text x="229" y="364" font-family="Microsoft YaHei,sans-serif" font-size="18" font-weight="700" fill="#252a40">今日学习入口</text>
+  <g>
+    <rect x="228" y="387" width="319" height="210" rx="8" fill="#fff" stroke="#e4e6ef"/>
+    <rect x="228" y="387" width="319" height="83" rx="8" fill="#e8efff"/>
+    <circle cx="498" cy="427" r="23" fill="#c8d5ff"/><text x="485" y="435" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#5968d9">数</text>
+    <text x="252" y="422" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#64729e">数学 · 课程学习</text>
+    <text x="252" y="449" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#252a40">确定位置：数对与路线</text>
+    <text x="252" y="501" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#777e90">分步讲解 · 互动尝试 · 独立练习</text>
+    <rect x="252" y="533" width="112" height="38" rx="4" fill="#f1f3ff"/><text x="276" y="557" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#505fc7">开始学习 ↗</text>
+  </g>
+  <g>
+    <rect x="568" y="387" width="319" height="210" rx="8" fill="#fff" stroke="#e4e6ef"/>
+    <rect x="568" y="387" width="319" height="83" rx="8" fill="#fff1e6"/>
+    <circle cx="839" cy="427" r="23" fill="#ffdfca"/><text x="826" y="435" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#c67643">文</text>
+    <text x="592" y="422" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#9b6b4c">语文 · 互动样课</text>
+    <text x="592" y="449" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#252a40">《草原》精读与表达</text>
+    <text x="592" y="501" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#777e90">读一读 · 找依据 · 说说你的发现</text>
+    <rect x="592" y="533" width="112" height="38" rx="4" fill="#fff5ee"/><text x="616" y="557" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#a75f37">开始学习 ↗</text>
+  </g>
+  <g>
+    <rect x="908" y="387" width="342" height="210" rx="8" fill="#fff" stroke="#e4e6ef"/>
+    <rect x="908" y="387" width="342" height="83" rx="8" fill="#e8f5ef"/>
+    <circle cx="1202" cy="427" r="23" fill="#cdeada"/><text x="1189" y="435" font-family="Microsoft YaHei,sans-serif" font-size="21" fill="#3b8863">A</text>
+    <text x="932" y="422" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#548167">English · 课程练习</text>
+    <text x="932" y="449" font-family="Microsoft YaHei,sans-serif" font-size="19" font-weight="700" fill="#252a40">Growing up</text>
+    <text x="932" y="501" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#777e90">词汇跟读 · 情境表达 · 自我检查</text>
+    <rect x="932" y="533" width="112" height="38" rx="4" fill="#edf7f1"/><text x="956" y="557" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#397955">开始学习 ↗</text>
+  </g>
+  <rect x="228" y="625" width="1022" height="129" rx="8" fill="#fff" stroke="#e4e6ef"/>
+  <text x="254" y="666" font-family="Microsoft YaHei,sans-serif" font-size="15" font-weight="700" fill="#252a40">从练习到复习</text>
+  <text x="254" y="691" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#777e90">答题后查看解析；需要时回到对应知识点练习。</text>
+  <g font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#535a72"><rect x="655" y="651" width="108" height="45" rx="5" fill="#eef0ff"/><text x="677" y="678">在线练习</text><text x="777" y="680" fill="#969cb2">→</text><rect x="803" y="651" width="108" height="45" rx="5" fill="#f7f0ff"/><text x="825" y="678">错题整理</text><text x="925" y="680" fill="#969cb2">→</text><rect x="951" y="651" width="108" height="45" rx="5" fill="#edf7f1"/><text x="973" y="678">到期复习</text></g>
+  <rect x="1053" y="779" width="194" height="22" rx="3" fill="#fff3d6"/><text x="1065" y="794" font-family="Microsoft YaHei,sans-serif" font-size="9" fill="#876b2a">界面结构示意 · 非实机截图</text>
+</svg>

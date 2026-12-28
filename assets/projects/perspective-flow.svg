@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="800" viewBox="0 0 1320 800" role="img" aria-labelledby="title desc">
+  <title id="title">PerspectiveCropper 文档图像透视处理示意</title>
+  <desc id="desc">独立绘制的无真实证件信息合成图，展示偏斜页面、四角校正和规整输出结果</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#252824"/><stop offset="1" stop-color="#333730"/></linearGradient>
+    <linearGradient id="paper" x1="0" x2="0.8" y1="0" y2="1"><stop stop-color="#fffef8"/><stop offset="1" stop-color="#eae8db"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.2" width="1.6" height="1.6"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0c0d0b" flood-opacity=".36"/></filter>
+    <clipPath id="leftPaper"><path d="M150 177 570 130 616 591 195 630Z"/></clipPath>
+    <clipPath id="rightPaper"><path d="M806 135h354v494H806z"/></clipPath>
+  </defs>
+  <rect width="1320" height="800" rx="14" fill="url(#background)"/>
+  <rect x="0" y="0" width="1320" height="64" rx="14" fill="#1d201d"/>
+  <path d="M0 63h1320" stroke="#444740"/>
+  <rect x="25" y="17" width="27" height="27" rx="4" fill="#d4ff46"/>
+  <path d="M32 24h5v5h7v-5h5v13h-5v-4h-7v4h-5z" fill="#20231d"/>
+  <text x="64" y="36" font-family="Consolas,monospace" font-size="13" fill="#e9eadf">PerspectiveCropper</text>
+  <text x="1095" y="36" font-family="Microsoft YaHei,sans-serif" font-size="11" fill="#adb0a5">离线桌面工具 · 处理流程示意</text>
+  <text x="58" y="112" font-family="Consolas,monospace" font-size="11" fill="#c8ee5c">01 / SOURCE IMAGE</text>
+  <text x="805" y="112" font-family="Consolas,monospace" font-size="11" fill="#c8ee5c">03 / RECTIFIED OUTPUT</text>
+  <text x="661" y="336" text-anchor="middle" font-family="Microsoft YaHei,sans-serif" font-size="12" fill="#d8dacd">自动检测<br/>人工复核</text>
+  <path d="M632 380h48" stroke="#d4ff46" stroke-width="2"/>
+  <path d="m669 370 11 10-11 10" fill="none" stroke="#d4ff46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 177 570 130 616 591 195 630Z" fill="url(#paper)" filter="url(#shadow)"/>
+  <g clip-path="url(#leftPaper)">
+    <rect x="161" y="139" width="465" height="506" fill="url(#paper)"/>
+    <rect x="230" y="205" width="260" height="25" rx="3" fill="#383b34"/>
+    <rect x="230" y="252" width="200" height="7" rx="3" fill="#bbbbae"/><rect x="230" y="273" width="295" height="7" rx="3" fill="#c8c8bb"/>
+    <rect x="230" y="301" width="141" height="74" rx="3" fill="#d8e0dd" stroke="#78807b" stroke-width="2"/>
+    <path d="M249 350h101m-92-20h81" stroke="#7d847e" stroke-width="4" stroke-linecap="round"/>
+    <rect x="392" y="311" width="121" height="7" rx="3" fill="#b6b6aa"/><rect x="392" y="332" width="110" height="7" rx="3" fill="#cbcabd"/><rect x="392" y="353" width="100" height="7" rx="3" fill="#b6b6aa"/>
+    <path d="M230 408h282M230 431h259M230 454h288M230 477h263M230 500h273M230 523h235" stroke="#c2c2b5" stroke-width="6" stroke-linecap="round"/>
+    <path d="M230 562h103m-102 22h122" stroke="#d0cfc2" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g fill="#d4ff46" stroke="#1d211c" stroke-width="3"><circle cx="150" cy="177" r="10"/><circle cx="570" cy="130" r="10"/><circle cx="616" cy="591" r="10"/><circle cx="195" cy="630" r="10"/></g>
+  <path d="M143 157l14 40m401-78 24 21m41 439-24 20m-414 36-1-24" stroke="#d4ff46" stroke-width="2"/>
+  <path d="M806 135h354v494H806z" fill="url(#paper)" filter="url(#shadow)"/>
+  <g clip-path="url(#rightPaper)">
+    <rect x="806" y="135" width="354" height="494" fill="url(#paper)"/>
+    <rect x="851" y="184" width="260" height="25" rx="3" fill="#383b34"/>
+    <rect x="851" y="231" width="197" height="7" rx="3" fill="#bdbdb1"/><rect x="851" y="252" width="257" height="7" rx="3" fill="#cbcabd"/>
+    <rect x="851" y="280" width="120" height="79" rx="3" fill="#d9e0dc" stroke="#838b85" stroke-width="2"/>
+    <path d="M870 337h82m-77-20h69" stroke="#7d847e" stroke-width="4" stroke-linecap="round"/>
+    <rect x="991" y="290" width="106" height="7" rx="3" fill="#b8b8ab"/><rect x="991" y="311" width="101" height="7" rx="3" fill="#c6c6ba"/><rect x="991" y="332" width="89" height="7" rx="3" fill="#b8b8ab"/>
+    <path d="M851 389h258M851 412h240M851 435h259M851 458h236M851 481h246M851 504h221" stroke="#c4c3b7" stroke-width="6" stroke-linecap="round"/>
+    <path d="M851 549h99m-98 20h173" stroke="#d0cfc2" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <rect x="56" y="697" width="1208" height="63" rx="7" fill="#1d201d" stroke="#42453f"/>
+  <g font-family="Microsoft YaHei,sans-serif" font-size="10" fill="#d0d2c7"><circle cx="88" cy="728" r="7" fill="#d4ff46"/><text x="108" y="732">支持拖动四角复核</text><circle cx="299" cy="728" r="7" fill="#d4ff46"/><text x="319" y="732">单张或目录批量处理</text><circle cx="535" cy="728" r="7" fill="#d4ff46"/><text x="555" y="732">输出 PNG / JPEG / Word / PDF</text><rect x="1040" y="712" width="198" height="32" rx="3" fill="#30332c"/><text x="1056" y="733" fill="#afb3a6">合成页面 · 无真实证件信息</text></g>
+</svg>
